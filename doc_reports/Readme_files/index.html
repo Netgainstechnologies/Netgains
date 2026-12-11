@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <!-- NetGains Brand Favicon - Loaded dynamically via /src/utils/faviconLoader.ts -->
+    <!-- Uses: @/assets/9d987fc27ed463c64428b6248cf51d1d8093bba6.png -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, user-scalable=yes" />
+    <title>NetGains Technologies - Enterprise Solutions</title>
+    
+    <!-- Early Favicon Setup: Remove any cached/default favicons immediately -->
+    <script>
+      (function() {
+        // Remove any existing favicon links immediately
+        var existingLinks = document.querySelectorAll('link[rel*="icon"]');
+        existingLinks.forEach(function(link) {
+          link.remove();
+        });
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

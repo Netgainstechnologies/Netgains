@@ -1,0 +1,206 @@
+/* ==================================================================================
+   UNIFIED SCROLL ARCHITECTURE - NATIVE BROWSER SCROLLING FOR ALL DEVICES
+   ================================================================================== */
+
+/* CRITICAL: Use native browser window scrolling on all devices.
+   The header is viewport-level fixed and all anchor links use default browser behavior.
+   No inner scroll containers - html/body are the ONLY scroll containers. */
+
+/* ==================================================================================
+   GLOBAL SCROLL CONTAINER SETUP (ALL DEVICES)
+   ================================================================================== */
+
+/* Ensure html and body use native browser scrolling */
+html {
+  overflow-x: hidden; /* Prevent horizontal scroll only */
+  overflow-y: auto; /* Allow natural vertical scroll - this is the primary scroll container */
+  width: 100%;
+  height: 100%; /* Changed from auto to 100% - html fills viewport */
+  scroll-behavior: smooth; /* Enable smooth scrolling for anchor links */
+  -webkit-overflow-scrolling: touch; /* iOS momentum scrolling */
+}
+
+body {
+  overflow-x: hidden; /* Prevent horizontal scroll only */
+  overflow-y: visible; /* Changed from auto to visible - no scrolling here, only html scrolls */
+  width: 100%;
+  height: auto; /* Allow unlimited height */
+  min-height: 100vh; /* Allow body to expand beyond viewport */
+}
+
+/* Ensure #root does NOT create a nested scroll container */
+#root {
+  overflow-x: hidden; /* Prevent horizontal scroll only */
+  overflow-y: visible; /* CRITICAL: Allow content to flow naturally - no scrolling here */
+  width: 100%;
+  height: auto; /* Auto height to allow content to expand */
+  min-height: 100vh;
+}
+
+/* Ensure page wrappers don't interfere with natural scrolling */
+#root > div {
+  overflow: visible;
+  height: auto;
+}
+
+/* Ensure min-h-screen wrappers don't create scroll containers */
+.min-h-screen {
+  overflow: visible;
+  height: auto;
+  min-height: 100vh;
+}
+
+/* Ensure main element doesn't create a scroll container */
+main {
+  overflow-x: hidden;
+  overflow-y: visible; /* CRITICAL: No scrolling here - only at document level */
+  width: 100%;
+  height: auto;
+  max-height: none;
+}
+
+/* Ensure sections don't create scroll containers */
+section {
+  overflow-x: hidden;
+  overflow-y: visible; /* CRITICAL: No scrolling here - only at document level */
+  height: auto;
+  max-height: none;
+}
+
+/* Exception: Hero sections with parallax need overflow-hidden to contain background effects */
+section.overflow-hidden {
+  overflow: hidden !important;
+}
+
+/* Ensure container elements don't create scroll containers */
+.container {
+  overflow-x: hidden;
+  overflow-y: visible; /* CRITICAL: No scrolling here - only at document level */
+  max-width: 100%;
+}
+
+/* Ensure grid elements don't create scroll containers */
+[class*="grid"] {
+  overflow: visible;
+  height: auto;
+  max-height: none;
+}
+
+/* ==================================================================================
+   VIEWPORT-LEVEL STICKY HEADER (ALL DEVICES)
+   ================================================================================== */
+
+/* ALL DEVICES: Use fixed positioning for consistent viewport-level behavior */
+header {
+  position: fixed !important;
+  top: 0 !important;
+  left: 0 !important;
+  right: 0 !important;
+  z-index: 9999 !important;
+  width: 100% !important;
+  /* GPU acceleration for smooth rendering */
+  -webkit-backface-visibility: hidden !important;
+  backface-visibility: hidden !important;
+  -webkit-transform: translateZ(0) !important;
+  transform: translateZ(0) !important;
+  will-change: transform !important;
+}
+
+/* MOBILE: Header height ~72px */
+@media (max-width: 767px) {
+  /* Add padding to body to prevent content from hiding under fixed header */
+  body {
+    padding-top: 72px !important; /* Adjust based on mobile header height */
+  }
+  
+  /* Adjust scroll-padding-top for mobile anchor navigation */
+  html {
+    scroll-padding-top: 72px !important; /* Match body padding-top */
+  }
+}
+
+/* DESKTOP/TABLET: Header height ~80px */
+@media (min-width: 768px) {
+  /* Add padding to body to prevent content from hiding under fixed header */
+  body {
+    padding-top: 80px !important; /* Adjust based on desktop header height */
+  }
+  
+  /* Adjust scroll-padding-top for desktop anchor navigation */
+  html {
+    scroll-padding-top: 80px !important; /* Match body padding-top */
+  }
+}
+
+/* ==================================================================================
+   ANCHOR NAVIGATION - SCROLL MARGIN FOR STICKY HEADER
+   ================================================================================== */
+
+/* Add scroll margin to all sections so they don't hide under sticky header when navigating */
+section[id] {
+  scroll-margin-top: 80px; /* Desktop header height */
+}
+
+@media (max-width: 767px) {
+  section[id] {
+    scroll-margin-top: 72px; /* Mobile header height */
+  }
+}
+
+/* ==================================================================================
+   MOBILE-SPECIFIC FIXES
+   ================================================================================== */
+
+@media (max-width: 767px) {
+  /* Ensure all wrappers allow content to flow naturally */
+  #root > div,
+  .min-h-screen > div,
+  main > div {
+    overflow: visible !important;
+    height: auto !important;
+    max-height: none !important;
+  }
+  
+  /* Ensure specific landing page sections expand naturally */
+  #services-section,
+  #innovations-section,
+  #why-choose-section,
+  #trust-section,
+  #insights-section,
+  #value-proposition-section,
+  #cta-section,
+  #stats-section {
+    overflow: visible !important;
+    height: auto !important;
+    max-height: none !important;
+    min-height: 0 !important;
+  }
+  
+  /* Ensure all child elements expand naturally */
+  #services-section > *,
+  #innovations-section > *,
+  #why-choose-section > *,
+  #trust-section > *,
+  #insights-section > *,
+  #value-proposition-section > *,
+  #cta-section > *,
+  #stats-section > * {
+    overflow: visible !important;
+    height: auto !important;
+    max-height: none !important;
+  }
+}
+
+/* ==================================================================================
+   RADIX UI SCROLL LOCK FIX
+   ================================================================================== */
+
+/* Prevent Radix UI from locking scroll when modals/dialogs open */
+html[data-radix-scroll-lock],
+body[data-radix-scroll-lock] {
+  overflow: auto !important;
+}
+
+html[data-radix-scroll-lock] {
+  padding-right: 0 !important;
+}

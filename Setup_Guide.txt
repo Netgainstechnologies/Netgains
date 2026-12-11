@@ -1,0 +1,188 @@
+Installation Guide
+1. System Requirements
+
+Before installing the project, ensure the following software is installed on the server or local machine.
+
+Node.js v18 or later
+
+npm or yarn
+
+Git
+
+Supabase account (for database and backend)
+
+SMTP server access for sending emails
+
+Web server (optional for production)
+
+Nginx / Apache / IIS
+
+2. Clone the Repository
+
+Clone the project from the repository.
+
+git clone <repository-url>
+cd project-folder
+3. Install Dependencies
+
+Install all required project dependencies.
+
+npm install
+
+or
+
+yarn install
+4. Environment Configuration
+
+Create an environment configuration file.
+
+.env
+
+Add the following variables.
+
+# Supabase Configuration
+SUPABASE_URL=your_supabase_project_url
+SUPABASE_ANON_KEY=your_supabase_anon_key
+
+# SMTP Configuration
+SMTP_HOST=secure.netgains.in
+SMTP_PORT=25
+SMTP_USER=your_smtp_username
+SMTP_PASSWORD=your_smtp_password
+
+# Email Routing
+CONTACT_EMAIL=saleslead@netgainstechnologies.com
+CAREER_EMAIL=hr@yourdomain.com
+Email Behavior
+
+Contact Form submissions
+
+Sent to: saleslead@netgainstechnologies.com
+
+Career Form submissions
+
+Sent to: HR email configured in CAREER_EMAIL
+
+5. Database Setup (Supabase)
+
+Create the required tables in Supabase.
+
+Contact Form Table
+contacts
+
+Columns:
+
+Column	Type
+id	uuid
+name	text
+email	text
+phone	text
+message	text
+created_at	timestamp
+Career Form Table
+careers
+
+Columns:
+
+Column	Type
+id	uuid
+name	text
+email	text
+phone	text
+resume	text
+created_at	timestamp
+6. Important Contact Form Behavior
+
+The contact form does NOT depend on SMTP availability.
+
+Workflow:
+
+User submits form
+
+Data is immediately stored in the database
+
+Form returns success to the user instantly
+
+Email is sent asynchronously from database data
+
+This ensures:
+
+Form never delays
+
+Form never fails due to SMTP issues
+
+Emails are sent after submission
+
+7. Run the Application
+
+Start the development server.
+
+npm run dev
+
+or
+
+yarn dev
+
+The application will start on:
+
+http://localhost:3000
+8. Build for Production
+
+To create a production build:
+
+npm run build
+
+Then start the production server:
+
+npm run start
+9. SMTP Notes
+
+Current SMTP configuration:
+
+Host: secure.netgains.in
+Port: 25
+
+Important:
+
+The server uses self-signed SSL certificates
+
+SSL validation must be disabled or bypassed if strict validation fails
+
+Ensure Supabase / backend server IP is whitelisted
+
+10. Reports Directory
+
+All report-related files have been moved to a separate directory:
+
+/reports
+
+Structure example:
+
+project-root
+│
+├── reports
+│   ├── sales-report
+│   ├── analytics-report
+│   └── form-submission-report
+│
+├── src
+├── public
+└── README.md
+11. Email Flow Summary
+Form	Email Sent To
+Contact Form	saleslead@netgainstechnologies.com
+
+Career Form	HR Email
+12. Deployment
+
+For production hosting on company infrastructure:
+
+Build the project
+
+Configure .env
+
+Configure SMTP access
+
+Setup domain in web server
+
+Start application

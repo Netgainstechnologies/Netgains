@@ -1,0 +1,14 @@
+export { EmailArchitectureHero } from './EmailArchitectureHero';
+export { EmailArchitectureWhy } from './EmailArchitectureWhy';
+export { EmailArchitectureExplanation } from './EmailArchitectureExplanation';
+export { EmailArchitectureProblems } from './EmailArchitectureProblems';
+export { EmailArchitectureBusinessEmail } from './EmailArchitectureBusinessEmail';
+export { EmailArchitectureTransactional } from './EmailArchitectureTransactional';
+export { EmailArchitecturePromotional } from './EmailArchitecturePromotional';
+export { EmailArchitectureProtocolLayer } from './EmailArchitectureProtocolLayer';
+export { EmailArchitectureIPPools } from './EmailArchitectureIPPools';
+export { EmailArchitectureTrafficFlow } from './EmailArchitectureTrafficFlow';
+export { EmailArchitectureFlexCloud } from './EmailArchitectureFlexCloud';
+export { EmailArchitectureMonitoring } from './EmailArchitectureMonitoring';
+export { EmailArchitectureCTA } from './EmailArchitectureCTA';
+export { EmailArchitectureFooter } from './EmailArchitectureFooter';

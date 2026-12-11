@@ -1,0 +1,14 @@
+node_modules/
+dist/
+build/
+.cache/
+.env*
+.vite/
+*.tsbuildinfo
+*-debug.log*
+logs/
+*.log
+previous_builds/
+tmp/
+*.zip
+/supabase/.temp/

@@ -1,0 +1,12 @@
+# robots.txt for NetGains Technologies
+# https://www.netgainstechnologies.com
+
+User-agent: *
+Allow: /
+
+# Disallow admin and debug pages
+Disallow: /admin
+Disallow: /debugpartner
+
+# Sitemap location
+Sitemap: https://www.netgainstechnologies.com/sitemap.xml

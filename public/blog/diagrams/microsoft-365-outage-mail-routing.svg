@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 184" role="img" aria-labelledby="title description">
+  <title id="title">Microsoft 365 outage mail routing through Trove.M365</title>
+  <desc id="description">Inbound mail passes through SPAMFence and is delivered to Microsoft 365 day to day or to Trove.M365 during an outage.</desc>
+  <style>
+    .node { fill: #fff; stroke: #c9d8e6; stroke-width: 1.2; }
+    .node-blue { fill: #eff7fd; stroke: #9fc8e6; stroke-width: 1.2; }
+    .node-up { fill: #0060b4; stroke: #0060b4; stroke-width: 1.2; }
+    .title { font-family: Manrope, "Segoe UI", sans-serif; font-size: 10px; font-weight: 800; fill: #0d1b2a; letter-spacing: .01em; }
+    .title-inverse { font-family: Manrope, "Segoe UI", sans-serif; font-size: 10px; font-weight: 800; fill: #fff; letter-spacing: .01em; }
+    .subtitle { font-family: Manrope, "Segoe UI", sans-serif; font-size: 8.2px; font-weight: 500; fill: #6b7280; }
+    .subtitle-inverse { font-family: Manrope, "Segoe UI", sans-serif; font-size: 8.2px; font-weight: 500; fill: rgba(255,255,255,.82); }
+    .line { stroke: #c2d2e2; stroke-width: 1.4; fill: none; }
+    .line-hot { stroke: #e42527; stroke-width: 1.6; stroke-dasharray: 5 4; fill: none; }
+    .label { font-family: Manrope, "Segoe UI", sans-serif; font-size: 7.6px; font-weight: 800; fill: #6b7280; letter-spacing: .1em; text-transform: uppercase; }
+    .label-hot { font-family: Manrope, "Segoe UI", sans-serif; font-size: 7.6px; font-weight: 800; fill: #e42527; letter-spacing: .1em; text-transform: uppercase; }
+  </style>
+
+  <rect class="node" x="6" y="68" width="128" height="46" rx="8"/>
+  <text class="title" x="70" y="88" text-anchor="middle">Inbound mail</text>
+  <text class="subtitle" x="70" y="101" text-anchor="middle">sender → your domain</text>
+
+  <path class="line" d="M134 91 H192"/>
+  <text class="label" x="163" y="83" text-anchor="middle">MX</text>
+
+  <rect class="node-blue" x="192" y="58" width="142" height="66" rx="8"/>
+  <text class="title" x="263" y="79" text-anchor="middle">SPAMFence</text>
+  <text class="subtitle" x="263" y="93" text-anchor="middle">filters mail, then</text>
+  <text class="subtitle" x="263" y="104" text-anchor="middle">decides where</text>
+
+  <path class="line" d="M334 91 H372 V44 H406"/>
+  <path class="line-hot" d="M334 91 H372 V138 H406"/>
+  <text class="label" x="366" y="37" text-anchor="end">day to day</text>
+  <text class="label-hot" x="366" y="153" text-anchor="end">during an outage</text>
+
+  <rect class="node" x="406" y="20" width="228" height="48" rx="8"/>
+  <text class="title" x="422" y="40">Microsoft 365</text>
+  <text class="subtitle" x="422" y="54">Exchange Online mailboxes</text>
+
+  <rect class="node-up" x="406" y="114" width="228" height="48" rx="8"/>
+  <text class="title-inverse" x="422" y="134">Trove.M365</text>
+  <text class="subtitle-inverse" x="422" y="148">users read, reply and send</text>
+</svg>

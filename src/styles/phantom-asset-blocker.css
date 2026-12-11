@@ -1,0 +1,36 @@
+/**
+ * Phantom Asset Blocker
+ * 
+ * This CSS file blocks rendering of cached phantom images/elements
+ * from previous Figma Make builds that no longer exist in source code.
+ * 
+ * Issue: Comparison table "Email Delivery Options Compared" appearing globally
+ * Source: Cached asset 455ccc87d08f4b3362089deb3d5ba301b67fcb0f.png from old build
+ */
+
+/* Hide any image elements that contain the phantom cached asset hash */
+img[src*="455ccc87d08f4b3362089deb3d5ba301b67fcb0f"] {
+  display: none !important;
+  visibility: hidden !important;
+  opacity: 0 !important;
+  width: 0 !important;
+  height: 0 !important;
+  position: absolute !important;
+  left: -9999px !important;
+}
+
+/* Hide any div/container that might be wrapping the phantom image */
+div:has(> img[src*="455ccc87d08f4b3362089deb3d5ba301b67fcb0f"]) {
+  display: none !important;
+}
+
+/* Additional safety: hide any element with the phantom asset as background */
+*[style*="455ccc87d08f4b3362089deb3d5ba301b67fcb0f"] {
+  display: none !important;
+}
+
+/* Broad safety: hide any carousel/slider showing this cached image */
+.swiper-slide:has(img[src*="455ccc87d08f4b3362089deb3d5ba301b67fcb0f"]),
+.carousel-item:has(img[src*="455ccc87d08f4b3362089deb3d5ba301b67fcb0f"]) {
+  display: none !important;
+}

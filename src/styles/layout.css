@@ -1,0 +1,2185 @@
+/**
+ * Standardized Layout & Spacing System
+ * 
+ * This file provides consistent container widths, padding, and spacing
+ * across all pages and components for optimal responsiveness.
+ */
+
+@layer utilities {
+  /* ==================== CONTAINER SYSTEM ==================== */
+  
+  /* Standard content container with consistent max-width */
+  .container-standard {
+    width: 100%;
+    max-width: 1280px;
+    margin-left: auto;
+    margin-right: auto;
+    padding-left: 1rem;
+    padding-right: 1rem;
+  }
+  
+  @media (min-width: 640px) {
+    .container-standard {
+      padding-left: 1.5rem;
+      padding-right: 1.5rem;
+    }
+  }
+  
+  @media (min-width: 1024px) {
+    .container-standard {
+      padding-left: 2rem;
+      padding-right: 2rem;
+    }
+  }
+  
+  /* Narrow container for forms and focused content */
+  .container-narrow {
+    width: 100%;
+    max-width: 768px;
+    margin-left: auto;
+    margin-right: auto;
+    padding-left: 1rem;
+    padding-right: 1rem;
+  }
+  
+  @media (min-width: 640px) {
+    .container-narrow {
+      padding-left: 1.5rem;
+      padding-right: 1.5rem;
+    }
+  }
+  
+  /* Wide container for dashboard-style layouts */
+  .container-wide {
+    width: 100%;
+    max-width: 1440px;
+    margin-left: auto;
+    margin-right: auto;
+    padding-left: 1rem;
+    padding-right: 1rem;
+  }
+  
+  @media (min-width: 640px) {
+    .container-wide {
+      padding-left: 1.5rem;
+      padding-right: 1.5rem;
+    }
+  }
+  
+  @media (min-width: 1024px) {
+    .container-wide {
+      padding-left: 2rem;
+      padding-right: 2rem;
+    }
+  }
+  
+  /* Full bleed container (no padding, just max-width) */
+  .container-full-bleed {
+    width: 100%;
+    max-width: 1280px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+  
+  /* ==================== SECTION SPACING ==================== */
+  
+  /* Vertical section spacing scale */
+  .section-spacing-sm {
+    padding-top: 2rem;
+    padding-bottom: 2rem;
+  }
+  
+  @media (min-width: 640px) {
+    .section-spacing-sm {
+      padding-top: 3rem;
+      padding-bottom: 3rem;
+    }
+  }
+  
+  @media (min-width: 1024px) {
+    .section-spacing-sm {
+      padding-top: 4rem;
+      padding-bottom: 4rem;
+    }
+  }
+  
+  .section-spacing-md {
+    padding-top: 3rem;
+    padding-bottom: 3rem;
+  }
+  
+  @media (min-width: 640px) {
+    .section-spacing-md {
+      padding-top: 4rem;
+      padding-bottom: 4rem;
+    }
+  }
+  
+  @media (min-width: 1024px) {
+    .section-spacing-md {
+      padding-top: 5rem;
+      padding-bottom: 5rem;
+    }
+  }
+  
+  .section-spacing-lg {
+    padding-top: 4rem;
+    padding-bottom: 4rem;
+  }
+  
+  @media (min-width: 640px) {
+    .section-spacing-lg {
+      padding-top: 5rem;
+      padding-bottom: 5rem;
+    }
+  }
+  
+  @media (min-width: 1024px) {
+    .section-spacing-lg {
+      padding-top: 6rem;
+      padding-bottom: 6rem;
+    }
+  }
+  
+  /* ==================== FORM LAYOUTS ==================== */
+  
+  /* Responsive form grid - 2 columns on desktop, 1 on mobile */
+  .form-grid-responsive {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1rem;
+  }
+  
+  @media (min-width: 640px) {
+    .form-grid-responsive {
+      grid-template-columns: repeat(2, 1fr);
+      gap: 1.5rem;
+    }
+  }
+  
+  /* Form input standardization */
+  .form-input-standard {
+    width: 100%;
+    padding: 0.75rem 1rem;
+    border: 1px solid rgb(229 231 235);
+    border-radius: 0.5rem;
+    font-size: 1rem;
+    line-height: 1.5;
+    transition: all 0.2s;
+  }
+  
+  .form-input-standard:focus {
+    outline: none;
+    border-color: rgb(96 165 250);
+    box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.1);
+  }
+  
+  /* Form spacing between fields */
+  .form-field-spacing {
+    margin-bottom: 1rem;
+  }
+  
+  @media (min-width: 640px) {
+    .form-field-spacing {
+      margin-bottom: 1.5rem;
+    }
+  }
+  
+  /* ==================== CARD SPACING ==================== */
+  
+  /* Card grid with responsive columns */
+  .card-grid-2 {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+  
+  @media (min-width: 768px) {
+    .card-grid-2 {
+      grid-template-columns: repeat(2, 1fr);
+      gap: 2rem;
+    }
+  }
+  
+  .card-grid-3 {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+  
+  @media (min-width: 768px) {
+    .card-grid-3 {
+      grid-template-columns: repeat(2, 1fr);
+      gap: 2rem;
+    }
+  }
+  
+  @media (min-width: 1024px) {
+    .card-grid-3 {
+      grid-template-columns: repeat(3, 1fr);
+    }
+  }
+  
+  .card-grid-4 {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+  
+  @media (min-width: 640px) {
+    .card-grid-4 {
+      grid-template-columns: repeat(2, 1fr);
+      gap: 2rem;
+    }
+  }
+  
+  @media (min-width: 1024px) {
+    .card-grid-4 {
+      grid-template-columns: repeat(4, 1fr);
+    }
+  }
+  
+  /* ==================== RESPONSIVE UTILITIES ==================== */
+  
+  /* Hide scrollbars but keep functionality */
+  .scrollbar-hide {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+  
+  .scrollbar-hide::-webkit-scrollbar {
+    display: none;
+  }
+  
+  /* Prevent horizontal scroll on mobile */
+  .prevent-horizontal-scroll {
+    overflow-x: hidden;
+    max-width: 100%;
+  }
+  
+  /* Safe mobile padding (accounts for notches) */
+  .safe-padding-x {
+    padding-left: max(1rem, env(safe-area-inset-left));
+    padding-right: max(1rem, env(safe-area-inset-right));
+  }
+  
+  /* ==================== PROFESSIONAL HOVER STATES ==================== */
+  
+  /* Button hover - subtle elevation */
+  .hover-lift {
+    transition: box-shadow 0.2s ease-out, transform 0.2s ease-out;
+  }
+  
+  .hover-lift:hover {
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+    transform: translateY(-2px);
+  }
+  
+  /* Card hover - border and shadow change */
+  .hover-card {
+    transition: border-color 0.2s ease-out, box-shadow 0.2s ease-out;
+  }
+  
+  .hover-card:hover {
+    border-color: rgb(96 165 250);
+    box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+  }
+  
+  /* Background color hover */
+  .hover-bg-subtle {
+    transition: background-color 0.2s ease-out;
+  }
+  
+  .hover-bg-subtle:hover {
+    background-color: rgba(0, 0, 0, 0.02);
+  }
+  
+  /* Opacity hover */
+  .hover-opacity {
+    transition: opacity 0.2s ease-out;
+  }
+  
+  .hover-opacity:hover {
+    opacity: 0.95;
+  }
+  
+  /* Icon hover - subtle color change */
+  .hover-icon {
+    transition: color 0.2s ease-out;
+  }
+  
+  .hover-icon:hover {
+    color: rgb(59 130 246);
+  }
+  
+  /* Link hover - underline effect */
+  .hover-underline {
+    position: relative;
+  }
+  
+  .hover-underline::after {
+    content: '';
+    position: absolute;
+    bottom: -2px;
+    left: 0;
+    width: 0;
+    height: 2px;
+    background-color: currentColor;
+    transition: width 0.2s ease-out;
+  }
+  
+  .hover-underline:hover::after {
+    width: 100%;
+  }
+  
+  /* Chevron rotation - enterprise style (no bounce) */
+  .rotate-chevron {
+    transition: transform 0.2s ease-out;
+  }
+  
+  .rotate-chevron.expanded {
+    transform: rotate(180deg);
+  }
+  
+  /* NO ROTATION, SCALE, OR PLAYFUL EFFECTS - Enterprise grade only */
+  
+  /* ==================== SPACING SCALE ==================== */
+  
+  /* Gap utilities following standard scale: 16/24/32/48px */
+  .gap-standard-sm {
+    gap: 1rem; /* 16px */
+  }
+  
+  .gap-standard-md {
+    gap: 1.5rem; /* 24px */
+  }
+  
+  .gap-standard-lg {
+    gap: 2rem; /* 32px */
+  }
+  
+  .gap-standard-xl {
+    gap: 3rem; /* 48px */
+  }
+  
+  /* Responsive gap utilities */
+  @media (min-width: 640px) {
+    .gap-standard-sm {
+      gap: 1.5rem; /* 24px */
+    }
+    
+    .gap-standard-md {
+      gap: 2rem; /* 32px */
+    }
+    
+    .gap-standard-lg {
+      gap: 3rem; /* 48px */
+    }
+  }
+  
+  /* ==================== TABLE RESPONSIVENESS ==================== */
+  
+  /* Responsive table wrapper */
+  .table-responsive {
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+  }
+  
+  .table-responsive table {
+    min-width: 640px;
+    width: 100%;
+  }
+  
+  /* Table cell padding */
+  .table-cell-responsive {
+    padding: 0.75rem 1rem;
+  }
+  
+  @media (min-width: 768px) {
+    .table-cell-responsive {
+      padding: 1rem 1.5rem;
+    }
+  }
+  
+  /* ==================== RADIX SCROLL LOCK FIX ==================== */
+  html[data-radix-scroll-lock],
+  body[data-radix-scroll-lock] {
+    overflow: auto !important;
+  }
+
+  html[data-radix-scroll-lock] {
+    padding-right: 0 !important;
+  }
+
+  /* ==================== UNIFIED SCROLL ARCHITECTURE ==================== */
+  /* CRITICAL: Ensure all sections use document-level scrolling for anchor navigation */
+  
+  /* Add scroll margin to all sections with IDs so they don't hide under sticky header */
+  section[id] {
+    scroll-margin-top: 80px; /* Desktop header height */
+  }
+  
+  @media (max-width: 767px) {
+    section[id] {
+      scroll-margin-top: 72px; /* Mobile header height */
+    }
+  }
+
+  /* ==================== BLOG ARTICLE V2 WRAPPER ==================== */
+  /* Hide BlogLayout header elements when rendered inside ArticleContent */
+  .blog-article-wrapper > div {
+    min-height: 0 !important;
+    background: transparent !important;
+  }
+
+  .blog-article-wrapper article {
+    padding-top: 0 !important;
+    padding-bottom: 0 !important;
+    background: transparent !important;
+  }
+
+  .blog-article-wrapper .max-w-\[740px\] {
+    max-width: none !important;
+    padding: 0 !important;
+    margin: 0 !important;
+  }
+
+  /* Hide reading progress bar in wrapped articles */
+  .blog-article-wrapper .fixed {
+    display: none !important;
+  }
+
+  /* Ensure prose content in wrapped articles uses full width */
+  .blog-article-wrapper .prose {
+    max-width: none !important;
+  }
+
+  /* Ensure blog sections within prose maintain their styling */
+  .prose section {
+    all: revert;
+    display: block;
+  }
+
+  /* Reset prose styling for divs that have blog-specific classes */
+  .prose .bg-gray-50,
+  .prose .bg-white,
+  .prose .bg-blue-50,
+  .prose .bg-\\[\\#0060b4\\],
+  .prose .border-gray-200,
+  .prose .border-gray-300,
+  .prose .rounded-lg {
+    all: revert;
+  }
+
+  /* ==================== LANDING PAGE SECTION SCROLL FIX ==================== */
+  /* Prevent vertical scrolling inside specific sections on Home Page */
+  /* These sections must expand naturally with their content */
+  /* Also ensure sections don't slide under sticky header */
+  
+  #services-section,
+  #innovations-section,
+  #why-choose-section,
+  #trust-section,
+  #insights-section,
+  #value-proposition-section,
+  #cta-section,
+  #stats-section {
+    overflow-y: visible !important;
+    overflow-x: hidden;
+    max-height: none !important;
+    height: auto !important;
+    position: relative;
+    z-index: 1;
+    scroll-margin-top: 80px; /* Account for sticky header height */
+  }
+
+  /* Ensure all children within these sections can expand */
+  #services-section > *,
+  #innovations-section > *,
+  #why-choose-section > *,
+  #trust-section > *,
+  #insights-section > *,
+  #value-proposition-section > *,
+  #cta-section > *,
+  #stats-section > * {
+    overflow-y: visible !important;
+    max-height: none !important;
+    height: auto !important;
+  }
+
+  /* Ensure containers and grids within these sections expand naturally */
+  #services-section .container,
+  #innovations-section .container,
+  #why-choose-section .container,
+  #trust-section .container,
+  #insights-section .container,
+  #value-proposition-section .container,
+  #cta-section .container,
+  #stats-section .container {
+    overflow-y: visible !important;
+    max-height: none !important;
+    height: auto !important;
+  }
+
+  /* Ensure grid items can expand to fit content */
+  #services-section [class*="grid"],
+  #innovations-section [class*="grid"],
+  #why-choose-section [class*="grid"],
+  #trust-section [class*="grid"],
+  #insights-section [class*="grid"],
+  #value-proposition-section [class*="grid"],
+  #cta-section [class*="grid"],
+  #stats-section [class*="grid"] {
+    overflow: visible !important;
+    max-height: none !important;
+    height: auto !important;
+  }
+
+  /* ==================== DESKTOP-SPECIFIC SECTION HEIGHT FIXES ==================== */
+  /* DESKTOP ONLY: Prevent sections from using viewport height as scroll area */
+  /* Ensure sections expand naturally from initial render without internal scrollbars */
+  
+  @media (min-width: 768px) {
+    /* CRITICAL: COMPLETELY DISABLE VERTICAL SCROLLING ON ALL HOME PAGE SECTIONS */
+    /* These rules apply from the very first render to prevent any mini scrollbars */
+    
+    /* Level 1: Main section elements - NO viewport heights, NO scrolling */
+    #services-section,
+    #innovations-section,
+    #why-choose-section,
+    #trust-section,
+    #insights-section,
+    #value-proposition-section,
+    #cta-section,
+    #stats-section,
+    #testimonials-section {
+      height: auto !important;
+      min-height: 0 !important;
+      max-height: none !important;
+      overflow: visible !important;
+      overflow-y: visible !important;
+      overflow-x: hidden !important;
+    }
+
+    /* Level 2: All direct children - force natural expansion */
+    #services-section > *,
+    #innovations-section > *,
+    #why-choose-section > *,
+    #trust-section > *,
+    #insights-section > *,
+    #value-proposition-section > *,
+    #cta-section > *,
+    #stats-section > *,
+    #testimonials-section > * {
+      height: auto !important;
+      min-height: 0 !important;
+      max-height: none !important;
+      overflow: visible !important;
+      overflow-y: visible !important;
+    }
+
+    /* Level 3: Container and max-width wrappers */
+    #services-section .container,
+    #innovations-section .container,
+    #why-choose-section .container,
+    #trust-section .container,
+    #insights-section .container,
+    #value-proposition-section .container,
+    #cta-section .container,
+    #stats-section .container,
+    #testimonials-section .container,
+    #services-section .max-w-7xl,
+    #innovations-section .max-w-7xl,
+    #why-choose-section .max-w-7xl,
+    #trust-section .max-w-7xl,
+    #insights-section .max-w-7xl,
+    #value-proposition-section .max-w-7xl,
+    #cta-section .max-w-7xl,
+    #stats-section .max-w-7xl,
+    #testimonials-section .max-w-7xl {
+      height: auto !important;
+      min-height: 0 !important;
+      max-height: none !important;
+      overflow: visible !important;
+      overflow-y: visible !important;
+    }
+
+    /* Level 4: Grid containers - NO height constraints */
+    #services-section [class*="grid"],
+    #innovations-section [class*="grid"],
+    #why-choose-section [class*="grid"],
+    #trust-section [class*="grid"],
+    #insights-section [class*="grid"],
+    #value-proposition-section [class*="grid"],
+    #cta-section [class*="grid"],
+    #stats-section [class*="grid"],
+    #testimonials-section [class*="grid"] {
+      height: auto !important;
+      min-height: 0 !important;
+      max-height: none !important;
+      overflow: visible !important;
+    }
+
+    /* Level 5: All wrapper divs (first level) */
+    #services-section > div,
+    #innovations-section > div,
+    #why-choose-section > div,
+    #trust-section > div,
+    #insights-section > div,
+    #value-proposition-section > div,
+    #cta-section > div,
+    #stats-section > div,
+    #testimonials-section > div {
+      height: auto !important;
+      min-height: 0 !important;
+      max-height: none !important;
+      overflow: visible !important;
+      overflow-y: visible !important;
+    }
+
+    /* Level 6: Nested wrapper divs (second level) */
+    #services-section > div > div,
+    #innovations-section > div > div,
+    #why-choose-section > div > div,
+    #trust-section > div > div,
+    #insights-section > div > div,
+    #value-proposition-section > div > div,
+    #cta-section > div > div,
+    #stats-section > div > div,
+    #testimonials-section > div > div {
+      height: auto !important;
+      min-height: 0 !important;
+      max-height: none !important;
+      overflow: visible !important;
+    }
+
+    /* Level 7: AGGRESSIVE - ALL divs within sections (any nesting level) */
+    #services-section div,
+    #innovations-section div,
+    #why-choose-section div,
+    #trust-section div,
+    #insights-section div,
+    #value-proposition-section div,
+    #cta-section div,
+    #stats-section div,
+    #testimonials-section div {
+      min-height: 0 !important;
+      max-height: none !important;
+    }
+
+    /* Level 8: Flex containers - prevent flex-based height constraints */
+    #services-section [class*="flex"],
+    #innovations-section [class*="flex"],
+    #why-choose-section [class*="flex"],
+    #trust-section [class*="flex"],
+    #insights-section [class*="flex"],
+    #value-proposition-section [class*="flex"],
+    #cta-section [class*="flex"],
+    #stats-section [class*="flex"],
+    #testimonials-section [class*="flex"] {
+      min-height: 0 !important;
+      max-height: none !important;
+    }
+
+    /* Level 9: Motion/Framer Motion animation containers with data attributes */
+    #services-section [data-projection-id],
+    #innovations-section [data-projection-id],
+    #why-choose-section [data-projection-id],
+    #trust-section [data-projection-id],
+    #insights-section [data-projection-id],
+    #value-proposition-section [data-projection-id],
+    #cta-section [data-projection-id],
+    #stats-section [data-projection-id],
+    #testimonials-section [data-projection-id] {
+      height: auto !important;
+      min-height: 0 !important;
+      max-height: none !important;
+      overflow: visible !important;
+    }
+
+    /* Level 10: Target motion.div and motion elements directly */
+    #services-section [data-framer-component-type],
+    #innovations-section [data-framer-component-type],
+    #why-choose-section [data-framer-component-type],
+    #trust-section [data-framer-component-type],
+    #insights-section [data-framer-component-type],
+    #value-proposition-section [data-framer-component-type],
+    #cta-section [data-framer-component-type],
+    #stats-section [data-framer-component-type],
+    #testimonials-section [data-framer-component-type] {
+      height: auto !important;
+      min-height: 0 !important;
+      max-height: none !important;
+      overflow: visible !important;
+    }
+
+    /* Level 11: Any element with inline height styles - override them */
+    #services-section [style*="height"],
+    #innovations-section [style*="height"],
+    #why-choose-section [style*="height"],
+    #trust-section [style*="height"],
+    #insights-section [style*="height"],
+    #value-proposition-section [style*="height"],
+    #cta-section [style*="height"],
+    #stats-section [style*="height"],
+    #testimonials-section [style*="height"] {
+      height: auto !important;
+      min-height: 0 !important;
+      max-height: none !important;
+    }
+
+    /* Level 12: Any element with inline overflow styles - override them */
+    #services-section [style*="overflow"],
+    #innovations-section [style*="overflow"],
+    #why-choose-section [style*="overflow"],
+    #trust-section [style*="overflow"],
+    #insights-section [style*="overflow"],
+    #value-proposition-section [style*="overflow"],
+    #cta-section [style*="overflow"],
+    #stats-section [style*="overflow"],
+    #testimonials-section [style*="overflow"] {
+      overflow: visible !important;
+      overflow-y: visible !important;
+    }
+
+    /* Level 13: Relative and absolute positioned containers */
+    #services-section .relative,
+    #innovations-section .relative,
+    #why-choose-section .relative,
+    #trust-section .relative,
+    #insights-section .relative,
+    #value-proposition-section .relative,
+    #cta-section .relative,
+    #stats-section .relative,
+    #testimonials-section .relative {
+      min-height: 0 !important;
+      max-height: none !important;
+    }
+
+    /* Level 14: Block display elements */
+    #services-section .block,
+    #innovations-section .block,
+    #why-choose-section .block,
+    #trust-section .block,
+    #insights-section .block,
+    #value-proposition-section .block,
+    #cta-section .block,
+    #stats-section .block,
+    #testimonials-section .block {
+      min-height: 0 !important;
+      max-height: none !important;
+    }
+
+    /* Level 15: NUCLEAR OPTION - Remove Tailwind h-* and min-h-* classes if present */
+    #services-section [class*="h-screen"],
+    #innovations-section [class*="h-screen"],
+    #why-choose-section [class*="h-screen"],
+    #trust-section [class*="h-screen"],
+    #insights-section [class*="h-screen"],
+    #value-proposition-section [class*="h-screen"],
+    #cta-section [class*="h-screen"],
+    #stats-section [class*="h-screen"],
+    #testimonials-section [class*="h-screen"],
+    #services-section [class*="min-h-screen"],
+    #innovations-section [class*="min-h-screen"],
+    #why-choose-section [class*="min-h-screen"],
+    #trust-section [class*="min-h-screen"],
+    #insights-section [class*="min-h-screen"],
+    #value-proposition-section [class*="min-h-screen"],
+    #cta-section [class*="min-h-screen"],
+    #stats-section [class*="min-h-screen"],
+    #testimonials-section [class*="min-h-screen"],
+    #services-section [class*="h-[100vh]"],
+    #innovations-section [class*="h-[100vh]"],
+    #why-choose-section [class*="h-[100vh]"],
+    #trust-section [class*="h-[100vh]"],
+    #insights-section [class*="h-[100vh]"],
+    #value-proposition-section [class*="h-[100vh]"],
+    #cta-section [class*="h-[100vh]"],
+    #stats-section [class*="h-[100vh]"],
+    #testimonials-section [class*="h-[100vh]"],
+    #services-section [class*="min-h-[100vh]"],
+    #innovations-section [class*="min-h-[100vh]"],
+    #why-choose-section [class*="min-h-[100vh]"],
+    #trust-section [class*="min-h-[100vh]"],
+    #insights-section [class*="min-h-[100vh]"],
+    #value-proposition-section [class*="min-h-[100vh]"],
+    #cta-section [class*="min-h-[100vh]"],
+    #stats-section [class*="min-h-[100vh]"],
+    #testimonials-section [class*="min-h-[100vh]"] {
+      height: auto !important;
+      min-height: 0 !important;
+      max-height: none !important;
+      overflow: visible !important;
+      overflow-y: visible !important;
+    }
+
+    /* Level 16: CRITICAL - Ensure mx-auto centered containers don't constrain */
+    #services-section .mx-auto,
+    #innovations-section .mx-auto,
+    #why-choose-section .mx-auto,
+    #trust-section .mx-auto,
+    #insights-section .mx-auto,
+    #value-proposition-section .mx-auto,
+    #cta-section .mx-auto,
+    #stats-section .mx-auto,
+    #testimonials-section .mx-auto {
+      min-height: 0 !important;
+      max-height: none !important;
+    }
+
+    /* Level 17: Space-y wrapper divs */
+    #services-section [class*="space-y"],
+    #innovations-section [class*="space-y"],
+    #why-choose-section [class*="space-y"],
+    #trust-section [class*="space-y"],
+    #insights-section [class*="space-y"],
+    #value-proposition-section [class*="space-y"],
+    #cta-section [class*="space-y"],
+    #stats-section [class*="space-y"],
+    #testimonials-section [class*="space-y"] {
+      min-height: 0 !important;
+      max-height: none !important;
+    }
+  }
+
+  /* ==================== GOOGLE WORKSPACE PAGE DESKTOP SCROLL FIX ==================== */
+  /* DESKTOP ONLY: Prevent sections on Google Workspace page from creating internal scroll areas */
+  
+  @media (min-width: 768px) {
+    /* CRITICAL: COMPLETELY DISABLE VERTICAL SCROLLING ON GOOGLE WORKSPACE PAGE */
+    /* Target the page wrapper and all its section/animation containers */
+    
+    /* Level 1: Page wrapper - remove min-height viewport constraint */
+    .google-workspace-page {
+      min-height: 0 !important;
+    }
+
+    /* Level 2: All sections within Google Workspace page */
+    .google-workspace-page section,
+    .google-workspace-page > section {
+      height: auto !important;
+      min-height: 0 !important;
+      max-height: none !important;
+      overflow: visible !important;
+      overflow-y: visible !important;
+      overflow-x: hidden !important;
+    }
+
+    /* Level 3: All direct children of sections */
+    .google-workspace-page section > *,
+    .google-workspace-page > section > * {
+      height: auto !important;
+      min-height: 0 !important;
+      max-height: none !important;
+      overflow: visible !important;
+      overflow-y: visible !important;
+    }
+
+    /* Level 4: Container and max-width wrappers */
+    .google-workspace-page section .container,
+    .google-workspace-page section .max-w-7xl,
+    .google-workspace-page section .max-w-6xl,
+    .google-workspace-page section .max-w-5xl,
+    .google-workspace-page section .mx-auto {
+      height: auto !important;
+      min-height: 0 !important;
+      max-height: none !important;
+      overflow: visible !important;
+      overflow-y: visible !important;
+    }
+
+    /* Level 5: Grid containers */
+    .google-workspace-page section [class*="grid"] {
+      height: auto !important;
+      min-height: 0 !important;
+      max-height: none !important;
+      overflow: visible !important;
+    }
+
+    /* Level 6: Flex containers */
+    .google-workspace-page section [class*="flex"] {
+      min-height: 0 !important;
+      max-height: none !important;
+    }
+
+    /* Level 7: All divs within sections */
+    .google-workspace-page section div {
+      min-height: 0 !important;
+      max-height: none !important;
+    }
+
+    /* Level 8: Motion/Framer animation containers */
+    .google-workspace-page section [data-projection-id],
+    .google-workspace-page section [data-framer-component-type] {
+      height: auto !important;
+      min-height: 0 !important;
+      max-height: none !important;
+      overflow: visible !important;
+    }
+
+    /* Level 9: Elements with inline height styles */
+    .google-workspace-page section [style*="height"] {
+      height: auto !important;
+      min-height: 0 !important;
+      max-height: none !important;
+    }
+
+    /* Level 10: Elements with inline overflow styles */
+    .google-workspace-page section [style*="overflow"] {
+      overflow: visible !important;
+      overflow-y: visible !important;
+    }
+
+    /* Level 11: Relative and absolute positioned containers */
+    .google-workspace-page section .relative,
+    .google-workspace-page section .absolute {
+      min-height: 0 !important;
+      max-height: none !important;
+    }
+
+    /* Level 12: Block display elements */
+    .google-workspace-page section .block {
+      min-height: 0 !important;
+      max-height: none !important;
+    }
+
+    /* Level 13: NUCLEAR - Override Tailwind viewport classes */
+    .google-workspace-page section [class*="h-screen"],
+    .google-workspace-page section [class*="min-h-screen"],
+    .google-workspace-page section [class*="h-[100vh]"],
+    .google-workspace-page section [class*="min-h-[100vh]"] {
+      height: auto !important;
+      min-height: 0 !important;
+      max-height: none !important;
+      overflow: visible !important;
+      overflow-y: visible !important;
+    }
+
+    /* Level 14: Space-y wrapper divs */
+    .google-workspace-page section [class*="space-y"] {
+      min-height: 0 !important;
+      max-height: none !important;
+    }
+
+    /* Level 15: Specific section IDs that exist on Google Workspace page */
+    .google-workspace-page #features,
+    .google-workspace-page #pricing {
+      height: auto !important;
+      min-height: 0 !important;
+      max-height: none !important;
+      overflow: visible !important;
+      overflow-y: visible !important;
+    }
+
+    /* Level 16: All children of specific sections */
+    .google-workspace-page #features > *,
+    .google-workspace-page #pricing > *,
+    .google-workspace-page #features div,
+    .google-workspace-page #pricing div {
+      min-height: 0 !important;
+      max-height: none !important;
+    }
+
+    /* Level 17: AboutService component wrappers */
+    .google-workspace-page .about-service-section,
+    .google-workspace-page .about-service-section > *,
+    .google-workspace-page .about-service-section div {
+      height: auto !important;
+      min-height: 0 !important;
+      max-height: none !important;
+      overflow: visible !important;
+    }
+
+    /* Level 18: FAQ component wrappers */
+    .google-workspace-page .faq-section,
+    .google-workspace-page .faq-section > *,
+    .google-workspace-page .faq-section div {
+      height: auto !important;
+      min-height: 0 !important;
+      max-height: none !important;
+      overflow: visible !important;
+    }
+
+    /* Level 19: Nested wrapper divs (multiple levels) */
+    .google-workspace-page section > div,
+    .google-workspace-page section > div > div,
+    .google-workspace-page section > div > div > div {
+      height: auto !important;
+      min-height: 0 !important;
+      max-height: none !important;
+      overflow: visible !important;
+      overflow-y: visible !important;
+    }
+
+    /* Level 20: Card wrappers and group elements */
+    .google-workspace-page section .group,
+    .google-workspace-page section .card {
+      min-height: 0 !important;
+      max-height: none !important;
+    }
+  }
+
+  /* ==================== GOOGLE WORKSPACE PAGE MOBILE SCROLL FIX ==================== */
+  /* MOBILE ONLY: Prevent sections on Google Workspace page from creating internal scroll areas */
+  /* CRITICAL: These rules ensure ONLY the main document scrolls, never individual sections */
+  
+  @media (max-width: 767px) {
+    /* CRITICAL: COMPLETELY DISABLE VERTICAL SCROLLING ON GOOGLE WORKSPACE PAGE */
+    /* Target the page wrapper and all its section/animation containers */
+    
+    /* Level 1: Page wrapper - remove min-height viewport constraint */
+    .google-workspace-page {
+      min-height: 0 !important;
+    }
+
+    /* Level 2: All sections within Google Workspace page */
+    .google-workspace-page section,
+    .google-workspace-page > section {
+      height: auto !important;
+      min-height: 0 !important;
+      max-height: none !important;
+      overflow: visible !important;
+      overflow-y: visible !important;
+      overflow-x: hidden !important;
+    }
+
+    /* Level 3: All direct children of sections */
+    .google-workspace-page section > *,
+    .google-workspace-page > section > * {
+      height: auto !important;
+      min-height: 0 !important;
+      max-height: none !important;
+      overflow: visible !important;
+      overflow-y: visible !important;
+    }
+
+    /* Level 4: Container and max-width wrappers */
+    .google-workspace-page section .container,
+    .google-workspace-page section .max-w-7xl,
+    .google-workspace-page section .max-w-6xl,
+    .google-workspace-page section .max-w-5xl,
+    .google-workspace-page section .mx-auto {
+      height: auto !important;
+      min-height: 0 !important;
+      max-height: none !important;
+      overflow: visible !important;
+      overflow-y: visible !important;
+    }
+
+    /* Level 5: Grid containers */
+    .google-workspace-page section [class*="grid"] {
+      height: auto !important;
+      min-height: 0 !important;
+      max-height: none !important;
+      overflow: visible !important;
+    }
+
+    /* Level 6: Flex containers */
+    .google-workspace-page section [class*="flex"] {
+      min-height: 0 !important;
+      max-height: none !important;
+    }
+
+    /* Level 7: All divs within sections */
+    .google-workspace-page section div {
+      min-height: 0 !important;
+      max-height: none !important;
+    }
+
+    /* Level 8: Motion/Framer animation containers */
+    .google-workspace-page section [data-projection-id],
+    .google-workspace-page section [data-framer-component-type] {
+      height: auto !important;
+      min-height: 0 !important;
+      max-height: none !important;
+      overflow: visible !important;
+    }
+
+    /* Level 9: Elements with inline height styles */
+    .google-workspace-page section [style*="height"] {
+      height: auto !important;
+      min-height: 0 !important;
+      max-height: none !important;
+    }
+
+    /* Level 10: Elements with inline overflow styles */
+    .google-workspace-page section [style*="overflow"] {
+      overflow: visible !important;
+      overflow-y: visible !important;
+    }
+
+    /* Level 11: Relative and absolute positioned containers */
+    .google-workspace-page section .relative,
+    .google-workspace-page section .absolute {
+      min-height: 0 !important;
+      max-height: none !important;
+    }
+
+    /* Level 12: Block display elements */
+    .google-workspace-page section .block {
+      min-height: 0 !important;
+      max-height: none !important;
+    }
+
+    /* Level 13: NUCLEAR - Override Tailwind viewport classes */
+    .google-workspace-page section [class*="h-screen"],
+    .google-workspace-page section [class*="min-h-screen"],
+    .google-workspace-page section [class*="h-[100vh]"],
+    .google-workspace-page section [class*="min-h-[100vh]"] {
+      height: auto !important;
+      min-height: 0 !important;
+      max-height: none !important;
+      overflow: visible !important;
+      overflow-y: visible !important;
+    }
+
+    /* Level 14: Space-y wrapper divs */
+    .google-workspace-page section [class*="space-y"] {
+      min-height: 0 !important;
+      max-height: none !important;
+    }
+
+    /* Level 15: Specific section IDs that exist on Google Workspace page */
+    .google-workspace-page #features,
+    .google-workspace-page #pricing,
+    .google-workspace-page #gws-pricing {
+      height: auto !important;
+      min-height: 0 !important;
+      max-height: none !important;
+      overflow: visible !important;
+      overflow-y: visible !important;
+    }
+
+    /* Level 16: All children of specific sections */
+    .google-workspace-page #features > *,
+    .google-workspace-page #pricing > *,
+    .google-workspace-page #gws-pricing > *,
+    .google-workspace-page #features div,
+    .google-workspace-page #pricing div,
+    .google-workspace-page #gws-pricing div {
+      min-height: 0 !important;
+      max-height: none !important;
+    }
+
+    /* Level 17: AboutService component wrappers */
+    .google-workspace-page .about-service-section,
+    .google-workspace-page .about-service-section > *,
+    .google-workspace-page .about-service-section div {
+      height: auto !important;
+      min-height: 0 !important;
+      max-height: none !important;
+      overflow: visible !important;
+    }
+
+    /* Level 18: FAQ component wrappers */
+    .google-workspace-page .faq-section,
+    .google-workspace-page .faq-section > *,
+    .google-workspace-page .faq-section div {
+      height: auto !important;
+      min-height: 0 !important;
+      max-height: none !important;
+      overflow: visible !important;
+    }
+
+    /* Level 19: Nested wrapper divs (multiple levels) */
+    .google-workspace-page section > div,
+    .google-workspace-page section > div > div,
+    .google-workspace-page section > div > div > div {
+      height: auto !important;
+      min-height: 0 !important;
+      max-height: none !important;
+      overflow: visible !important;
+      overflow-y: visible !important;
+    }
+
+    /* Level 20: Card wrappers and group elements */
+    .google-workspace-page section .group,
+    .google-workspace-page section .card {
+      min-height: 0 !important;
+      max-height: none !important;
+    }
+  }
+
+  /* ==================== DNSSYNC PAGE DESKTOP SCROLL FIX ==================== */
+  /* DESKTOP ONLY: Prevent sections on DNSsync page from creating internal scroll areas */
+  
+  @media (min-width: 768px) {
+    /* CRITICAL: COMPLETELY DISABLE VERTICAL SCROLLING ON DNSSYNC PAGE */
+    /* Target the page wrapper and all its section/animation containers */
+    
+    /* Level 1: Page wrapper - remove min-height viewport constraint */
+    .dnssync-page {
+      min-height: 0 !important;
+    }
+
+    /* Level 2: All sections within DNSsync page */
+    .dnssync-page section,
+    .dnssync-page > section {
+      height: auto !important;
+      min-height: 0 !important;
+      max-height: none !important;
+      overflow: visible !important;
+      overflow-y: visible !important;
+      overflow-x: hidden !important;
+    }
+
+    /* Level 3: All direct children of sections */
+    .dnssync-page section > *,
+    .dnssync-page > section > * {
+      height: auto !important;
+      min-height: 0 !important;
+      max-height: none !important;
+      overflow: visible !important;
+      overflow-y: visible !important;
+    }
+
+    /* Level 4: Container and max-width wrappers */
+    .dnssync-page section .container,
+    .dnssync-page section .max-w-7xl,
+    .dnssync-page section .max-w-6xl,
+    .dnssync-page section .max-w-5xl,
+    .dnssync-page section .mx-auto {
+      height: auto !important;
+      min-height: 0 !important;
+      max-height: none !important;
+      overflow: visible !important;
+      overflow-y: visible !important;
+    }
+
+    /* Level 5: Grid containers */
+    .dnssync-page section [class*="grid"] {
+      height: auto !important;
+      min-height: 0 !important;
+      max-height: none !important;
+      overflow: visible !important;
+    }
+
+    /* Level 6: Flex containers */
+    .dnssync-page section [class*="flex"] {
+      min-height: 0 !important;
+      max-height: none !important;
+    }
+
+    /* Level 7: All divs within sections */
+    .dnssync-page section div {
+      min-height: 0 !important;
+      max-height: none !important;
+    }
+
+    /* Level 8: Motion/Framer animation containers */
+    .dnssync-page section [data-projection-id],
+    .dnssync-page section [data-framer-component-type] {
+      height: auto !important;
+      min-height: 0 !important;
+      max-height: none !important;
+      overflow: visible !important;
+    }
+
+    /* Level 9: Elements with inline height styles */
+    .dnssync-page section [style*="height"] {
+      height: auto !important;
+      min-height: 0 !important;
+      max-height: none !important;
+    }
+
+    /* Level 10: Elements with inline overflow styles */
+    .dnssync-page section [style*="overflow"] {
+      overflow: visible !important;
+      overflow-y: visible !important;
+    }
+
+    /* Level 11: Relative and absolute positioned containers */
+    .dnssync-page section .relative,
+    .dnssync-page section .absolute {
+      min-height: 0 !important;
+      max-height: none !important;
+    }
+
+    /* Level 12: Block display elements */
+    .dnssync-page section .block {
+      min-height: 0 !important;
+      max-height: none !important;
+    }
+
+    /* Level 13: NUCLEAR - Override Tailwind viewport classes */
+    .dnssync-page section [class*="h-screen"],
+    .dnssync-page section [class*="min-h-screen"],
+    .dnssync-page section [class*="h-[100vh]"],
+    .dnssync-page section [class*="min-h-[100vh]"] {
+      height: auto !important;
+      min-height: 0 !important;
+      max-height: none !important;
+      overflow: visible !important;
+      overflow-y: visible !important;
+    }
+
+    /* Level 14: Space-y wrapper divs */
+    .dnssync-page section [class*="space-y"] {
+      min-height: 0 !important;
+      max-height: none !important;
+    }
+
+    /* Level 15: AboutService component wrappers */
+    .dnssync-page .about-service-section,
+    .dnssync-page .about-service-section > *,
+    .dnssync-page .about-service-section div {
+      height: auto !important;
+      min-height: 0 !important;
+      max-height: none !important;
+      overflow: visible !important;
+    }
+
+    /* Level 16: FAQ component wrappers */
+    .dnssync-page .faq-section,
+    .dnssync-page .faq-section > *,
+    .dnssync-page .faq-section div {
+      height: auto !important;
+      min-height: 0 !important;
+      max-height: none !important;
+      overflow: visible !important;
+    }
+
+    /* Level 17: Nested wrapper divs (multiple levels) */
+    .dnssync-page section > div,
+    .dnssync-page section > div > div,
+    .dnssync-page section > div > div > div {
+      height: auto !important;
+      min-height: 0 !important;
+      max-height: none !important;
+      overflow: visible !important;
+      overflow-y: visible !important;
+    }
+
+    /* Level 18: Card wrappers and group elements */
+    .dnssync-page section .group,
+    .dnssync-page section .card {
+      min-height: 0 !important;
+      max-height: none !important;
+    }
+
+    /* Level 19: Main element wrapper */
+    .dnssync-page main {
+      min-height: 0 !important;
+      max-height: none !important;
+      overflow: visible !important;
+    }
+
+    /* Level 20: All article and aside elements */
+    .dnssync-page section article,
+    .dnssync-page section aside {
+      min-height: 0 !important;
+      max-height: none !important;
+    }
+  }
+
+  /* ==================== FLEXCLOUD PAGE DESKTOP SCROLL FIX ==================== */
+  /* DESKTOP ONLY: Prevent sections on FlexCloud page from creating internal scroll areas */
+  
+  @media (min-width: 768px) {
+    /* CRITICAL: COMPLETELY DISABLE VERTICAL SCROLLING ON FLEXCLOUD PAGE */
+    /* Target the page wrapper and all its section/animation containers */
+    
+    /* Level 1: Page wrapper - remove min-height viewport constraint */
+    .flexcloud-page {
+      min-height: 0 !important;
+    }
+
+    /* Level 2: All sections within FlexCloud page */
+    .flexcloud-page section,
+    .flexcloud-page > section {
+      height: auto !important;
+      min-height: 0 !important;
+      max-height: none !important;
+      overflow: visible !important;
+      overflow-y: visible !important;
+      overflow-x: hidden !important;
+    }
+
+    /* Level 3: All direct children of sections */
+    .flexcloud-page section > *,
+    .flexcloud-page > section > * {
+      height: auto !important;
+      min-height: 0 !important;
+      max-height: none !important;
+      overflow: visible !important;
+      overflow-y: visible !important;
+    }
+
+    /* Level 4: Container and max-width wrappers */
+    .flexcloud-page section .container,
+    .flexcloud-page section .max-w-7xl,
+    .flexcloud-page section .max-w-6xl,
+    .flexcloud-page section .max-w-5xl,
+    .flexcloud-page section .mx-auto {
+      height: auto !important;
+      min-height: 0 !important;
+      max-height: none !important;
+      overflow: visible !important;
+      overflow-y: visible !important;
+    }
+
+    /* Level 5: Grid containers */
+    .flexcloud-page section [class*="grid"] {
+      height: auto !important;
+      min-height: 0 !important;
+      max-height: none !important;
+      overflow: visible !important;
+    }
+
+    /* Level 6: Flex containers */
+    .flexcloud-page section [class*="flex"] {
+      min-height: 0 !important;
+      max-height: none !important;
+    }
+
+    /* Level 7: All divs within sections */
+    .flexcloud-page section div {
+      min-height: 0 !important;
+      max-height: none !important;
+    }
+
+    /* Level 8: Motion/Framer animation containers */
+    .flexcloud-page section [data-projection-id],
+    .flexcloud-page section [data-framer-component-type] {
+      height: auto !important;
+      min-height: 0 !important;
+      max-height: none !important;
+      overflow: visible !important;
+    }
+
+    /* Level 9: Elements with inline height styles */
+    .flexcloud-page section [style*="height"] {
+      height: auto !important;
+      min-height: 0 !important;
+      max-height: none !important;
+    }
+
+    /* Level 10: Elements with inline overflow styles */
+    .flexcloud-page section [style*="overflow"] {
+      overflow: visible !important;
+      overflow-y: visible !important;
+    }
+
+    /* Level 11: Relative and absolute positioned containers */
+    .flexcloud-page section .relative,
+    .flexcloud-page section .absolute {
+      min-height: 0 !important;
+      max-height: none !important;
+    }
+
+    /* Level 12: Block display elements */
+    .flexcloud-page section .block {
+      min-height: 0 !important;
+      max-height: none !important;
+    }
+
+    /* Level 13: NUCLEAR - Override Tailwind viewport classes */
+    .flexcloud-page section [class*="h-screen"],
+    .flexcloud-page section [class*="min-h-screen"],
+    .flexcloud-page section [class*="h-[100vh]"],
+    .flexcloud-page section [class*="min-h-[100vh]"] {
+      height: auto !important;
+      min-height: 0 !important;
+      max-height: none !important;
+      overflow: visible !important;
+      overflow-y: visible !important;
+    }
+
+    /* Level 14: Space-y wrapper divs */
+    .flexcloud-page section [class*="space-y"] {
+      min-height: 0 !important;
+      max-height: none !important;
+    }
+
+    /* Level 15: AboutService component wrappers */
+    .flexcloud-page .about-service-section,
+    .flexcloud-page .about-service-section > *,
+    .flexcloud-page .about-service-section div {
+      height: auto !important;
+      min-height: 0 !important;
+      max-height: none !important;
+      overflow: visible !important;
+    }
+
+    /* Level 16: FAQ component wrappers */
+    .flexcloud-page .faq-section,
+    .flexcloud-page .faq-section > *,
+    .flexcloud-page .faq-section div {
+      height: auto !important;
+      min-height: 0 !important;
+      max-height: none !important;
+      overflow: visible !important;
+    }
+
+    /* Level 17: Nested wrapper divs (multiple levels) */
+    .flexcloud-page section > div,
+    .flexcloud-page section > div > div,
+    .flexcloud-page section > div > div > div {
+      height: auto !important;
+      min-height: 0 !important;
+      max-height: none !important;
+      overflow: visible !important;
+      overflow-y: visible !important;
+    }
+
+    /* Level 18: Card wrappers and group elements */
+    .flexcloud-page section .group,
+    .flexcloud-page section .card {
+      min-height: 0 !important;
+      max-height: none !important;
+    }
+
+    /* Level 19: Main element wrapper */
+    .flexcloud-page main {
+      min-height: 0 !important;
+      max-height: none !important;
+      overflow: visible !important;
+    }
+
+    /* Level 20: All article and aside elements */
+    .flexcloud-page section article,
+    .flexcloud-page section aside {
+      min-height: 0 !important;
+      max-height: none !important;
+    }
+  }
+
+  /* Mobile-specific fixes for landing sections */
+  @media (max-width: 767px) {
+    #services-section,
+    #innovations-section,
+    #why-choose-section,
+    #trust-section,
+    #insights-section,
+    #value-proposition-section,
+    #cta-section,
+    #stats-section {
+      overflow-y: visible !important;
+      overflow-x: hidden !important;
+      max-height: none !important;
+      height: auto !important;
+      min-height: 0 !important;
+      position: relative !important;
+      z-index: auto !important;
+      margin-top: 0 !important;
+      margin-bottom: 0 !important;
+      scroll-margin-top: 64px; /* Account for mobile sticky header (h-16 = 64px) */
+      display: block !important;
+    }
+
+    /* Ensure all wrapper divs expand */
+    #services-section > *,
+    #innovations-section > *,
+    #why-choose-section > *,
+    #trust-section > *,
+    #insights-section > *,
+    #value-proposition-section > *,
+    #cta-section > *,
+    #stats-section > * {
+      overflow: visible !important;
+      max-height: none !important;
+      height: auto !important;
+      min-height: 0 !important;
+    }
+
+    /* Ensure containers expand */
+    #services-section .container,
+    #innovations-section .container,
+    #why-choose-section .container,
+    #trust-section .container,
+    #insights-section .container,
+    #value-proposition-section .container,
+    #cta-section .container,
+    #stats-section .container {
+      overflow: visible !important;
+      max-height: none !important;
+      height: auto !important;
+      min-height: 0 !important;
+    }
+
+    /* Ensure max-w wrappers expand */
+    #services-section .max-w-7xl,
+    #innovations-section .max-w-7xl,
+    #why-choose-section .max-w-7xl,
+    #trust-section .max-w-7xl,
+    #insights-section .max-w-7xl,
+    #value-proposition-section .max-w-7xl,
+    #cta-section .max-w-7xl,
+    #stats-section .max-w-7xl {
+      overflow: visible !important;
+      max-height: none !important;
+      height: auto !important;
+      min-height: 0 !important;
+    }
+
+    /* Ensure service cards and content expand fully on mobile */
+    #services-section .space-y-2,
+    #services-section > div,
+    #services-section [class*="grid"] > div {
+      overflow: visible !important;
+      max-height: none !important;
+      height: auto !important;
+    }
+
+    /* Ensure grids expand */
+    #services-section [class*="grid"],
+    #innovations-section [class*="grid"],
+    #why-choose-section [class*="grid"],
+    #trust-section [class*="grid"],
+    #insights-section [class*="grid"],
+    #value-proposition-section [class*="grid"],
+    #cta-section [class*="grid"],
+    #stats-section [class*="grid"] {
+      overflow: visible !important;
+      max-height: none !important;
+      height: auto !important;
+      min-height: 0 !important;
+    }
+
+    /* Allow cards to show their shadows and content properly */
+    #innovations-section > div > div,
+    #why-choose-section > div > div,
+    #trust-section > div > div,
+    #insights-section > div > div {
+      margin-bottom: 0 !important;
+    }
+
+    /* Ensure no clipping of card shadows */
+    #innovations-section .group,
+    #why-choose-section .group,
+    #trust-section .group,
+    #insights-section .group {
+      margin-bottom: 1.5rem;
+    }
+
+    /* CRITICAL: Trust section specific mobile fixes */
+    #trust-section .grid,
+    #trust-section [class*="grid"] {
+      overflow: visible !important;
+      height: auto !important;
+      max-height: none !important;
+      min-height: 0 !important;
+    }
+
+    #trust-section .group,
+    #trust-section [class*="grid"] > div {
+      overflow: visible !important;
+      height: auto !important;
+      max-height: none !important;
+      min-height: 0 !important;
+    }
+
+    #trust-section [data-projection-id] {
+      overflow: visible !important;
+      height: auto !important;
+      max-height: none !important;
+      min-height: 0 !important;
+    }
+
+    /* CRITICAL: Testimonials section specific mobile fixes */
+    #testimonials-section,
+    #testimonials-section > *,
+    #testimonials-section .container,
+    #testimonials-section .max-w-7xl {
+      overflow: visible !important;
+      height: auto !important;
+      max-height: none !important;
+      min-height: 0 !important;
+    }
+
+    #testimonials-section .grid,
+    #testimonials-section [class*="grid"] {
+      overflow: visible !important;
+      height: auto !important;
+      max-height: none !important;
+      min-height: 0 !important;
+    }
+
+    #testimonials-section [data-projection-id] {
+      overflow: visible !important;
+      height: auto !important;
+      max-height: none !important;
+      min-height: 0 !important;
+    }
+  }
+
+  /* Extra small mobile (320px-479px) - even more clearance */
+  @media (max-width: 479px) {
+    #services-section,
+    #innovations-section,
+    #why-choose-section,
+    #trust-section,
+    #insights-section,
+    #value-proposition-section,
+    #cta-section,
+    #stats-section {
+      scroll-margin-top: 56px; /* Account for extra small mobile header (h-14 = 56px) */
+    }
+  }
+
+  /* ==================== MOBILE STICKY HEADER CLEARANCE ==================== */
+  /* Ensure content doesn't hide behind sticky header on mobile */
+  @media (max-width: 767px) {
+    /* Add top spacing to main element to prevent sticky header overlap */
+    .min-h-screen > header + main {
+      padding-top: 0 !important;
+      margin-top: 0 !important;
+    }
+
+    /* Ensure Motion div wrappers don't constrain height */
+    #services-section [data-projection-id],
+    #innovations-section [data-projection-id],
+    #why-choose-section [data-projection-id],
+    #trust-section [data-projection-id],
+    #insights-section [data-projection-id],
+    #value-proposition-section [data-projection-id],
+    #cta-section [data-projection-id],
+    #stats-section [data-projection-id] {
+      height: auto !important;
+      max-height: none !important;
+      min-height: 0 !important;
+    }
+  }
+
+  /* ==================== BLOG ARTICLE PAGES LAYOUT ENFORCEMENT ==================== */
+  /* Ensure blog post titles and content stay in normal flow on all 23 blog article pages */
+  /* This prevents any full-width, fixed, absolute, or viewport-based positioning issues */
+  
+  /* Target all blog article pages - applies to BlogArticleV2Page and ArticleContent component */
+  
+  /* CRITICAL: Infographic Protection - Must come FIRST to prevent CSS cascade issues */
+  /* Protect all infographic components and their children from blog article CSS interference */
+  article.bg-white .bg-gradient-to-br *[class*="absolute"],
+  article.bg-white .bg-gradient-to-br *[class*="relative"],
+  article.bg-white .bg-gradient-to-br .absolute,
+  article.bg-white .bg-gradient-to-br .relative {
+    position: absolute !important;
+  }
+  
+  article.bg-white .bg-gradient-to-br *[class*="relative"]:not([class*="absolute"]),
+  article.bg-white .bg-gradient-to-br .relative:not(.absolute),
+  article.bg-white .bg-gradient-to-br > div {
+    position: relative !important;
+  }
+  
+  article.bg-white .bg-gradient-to-br *[class*="transform"],
+  article.bg-white .bg-gradient-to-br *[class*="translate"],
+  article.bg-white .bg-gradient-to-br *[class*="-translate"] {
+    transform: var(--tw-transform) !important;
+  }
+
+  /* Level 1: Blog article main content area - enforce normal flow */
+  article.bg-white {
+    position: static !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    transform: none !important;
+    margin-left: 0 !important;
+    margin-right: 0 !important;
+  }
+
+  /* Level 2: Blog article header (contains h1 title) - keep in normal flow */
+  article.bg-white > header {
+    position: static !important;
+    width: 100% !important;
+    max-width: none !important;
+    transform: none !important;
+    margin: 0 !important;
+    left: auto !important;
+    right: auto !important;
+    top: auto !important;
+  }
+
+  /* Level 3: Blog article title (h1) - explicitly normal positioning */
+  article.bg-white h1,
+  article.bg-white > header h1 {
+    position: static !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    transform: none !important;
+    margin-left: 0 !important;
+    margin-right: 0 !important;
+    left: auto !important;
+    right: auto !important;
+    top: auto !important;
+    overflow: visible !important;
+  }
+
+  /* Level 4: Blog article container grid - proper constraints */
+  .grid.grid-cols-1.lg\\:grid-cols-3 {
+    position: relative !important;
+    overflow: visible !important;
+  }
+
+  /* Level 5: Blog article left column (main content) */
+  .lg\\:col-span-2 {
+    position: relative !important;
+    overflow: visible !important;
+  }
+
+  /* Level 6: Prevent any parent containers from clipping blog content */
+  main.flex-1,
+  main .max-w-7xl,
+  main .mx-auto {
+    overflow: visible !important;
+    position: relative !important;
+  }
+
+  /* Level 7: Blog content wrapper - enforce max-width and centering */
+  .max-w-7xl.mx-auto.px-4.sm\\:px-6.lg\\:px-8.py-8 {
+    position: relative !important;
+    overflow: visible !important;
+  }
+
+  /* Level 7.5: CRITICAL INFOGRAPHIC ISOLATION - FREE ESP & GMAIL SPAM WARNINGS */
+  /* These two blog-specific infographic wrappers must be completely isolated from blog article CSS */
+  /* Applied ONLY to: "Why can't I use a FREE ESP" and "Why email landing in gmail SPAM?" blogs */
+  
+  /* Create isolation context for the two specific infographics */
+  .infographic-isolation-wrapper.free-esp-infographic-wrapper,
+  .infographic-isolation-wrapper.gmail-spam-warnings-infographic-wrapper {
+    position: relative !important;
+    isolation: isolate !important;
+    z-index: 1 !important;
+    /* Prevent color inheritance that might affect SVG fills */
+    color: initial !important;
+  }
+
+  /* Don't apply the aggressive Level 8 position: static rule inside these wrappers */
+  /* The infographic components handle their own positioning and styling */
+
+  /* Level 7.6: Shun Purchasing Infographic Wrapper - Normal Flow Positioning */
+  /* Applied ONLY to: "Shun Purchasing email list" blog */
+  .shun-purchasing-infographic-wrapper {
+    position: relative !important;
+    top: auto !important;
+    left: auto !important;
+    transform: none !important;
+    isolation: isolate !important;
+  }
+
+  /* Level 7.7: CRITICAL - Preserve absolute positioning for infographic diamond badges */
+  /* This rule MUST come BEFORE Level 8 to prevent position: static from overriding */
+  /* Targets all absolutely-positioned elements within infographic containers */
+  article.bg-white .bg-gradient-to-br .absolute,
+  article.bg-white .bg-gradient-to-br *[class*="absolute"],
+  article.bg-white .infographic-isolation-wrapper .absolute,
+  article.bg-white .infographic-isolation-wrapper *[class*="absolute"],
+  article.bg-white .shun-purchasing-infographic-wrapper .absolute,
+  article.bg-white .shun-purchasing-infographic-wrapper *[class*="absolute"] {
+    position: absolute !important;
+  }
+
+  /* Level 8: Override any global positioning on blog article elements */
+  /* EXCEPTION: Exclude infographic wrappers (.bg-gradient-to-br), infographic-isolation-wrapper, shun-purchasing-infographic-wrapper, and their children */
+  article.bg-white *:not(.fixed):not([class*="absolute"]):not(.bg-gradient-to-br):not(.bg-gradient-to-br *):not(.infographic-isolation-wrapper):not(.infographic-isolation-wrapper *):not(.shun-purchasing-infographic-wrapper):not(.shun-purchasing-infographic-wrapper *) {
+    position: static !important;
+  }
+
+  /* Level 9: Ensure breadcrumb + article spacing is normal */
+  article.bg-white,
+  article header {
+    margin-top: 0 !important;
+    padding-top: 0 !important;
+  }
+
+  /* Level 10: Prevent viewport-width bleeding on blog articles */
+  article.bg-white,
+  article.bg-white > *,
+  article.bg-white header,
+  article.bg-white h1 {
+    max-width: 100% !important;
+    box-sizing: border-box !important;
+  }
+
+  /* Level 11: Explicit prose container constraints */
+  .prose,
+  .prose-lg {
+    position: static !important;
+    overflow: visible !important;
+  }
+
+  /* Level 12: Blog metadata row - keep in flow */
+  article.bg-white > header .flex.flex-wrap.items-center {
+    position: static !important;
+    width: 100% !important;
+  }
+
+  /* Level 13: Featured image container - normal flow */
+  article.bg-white .mb-10.rounded-lg.overflow-hidden {
+    position: relative !important;
+    overflow: hidden !important;
+  }
+
+  /* Level 14: Ensure no transforms on any blog article ancestors */
+  .min-h-screen.bg-white.flex.flex-col {
+    transform: none !important;
+    position: relative !important;
+  }
+
+  /* Level 15: Blog navigation elements stay in flow */
+  article.bg-white nav,
+  article.bg-white .border-t {
+    position: static !important;
+  }
+
+  /* Level 16: Override any Motion/Framer animation positioning issues */
+  article.bg-white [data-projection-id],
+  article.bg-white [data-framer-component-type] {
+    position: static !important;
+    transform: none !important;
+  }
+
+  /* Level 17: Ensure blog sidebar doesn't affect article layout */
+  .lg\\:col-span-1 {
+    position: relative !important;
+  }
+
+  /* Level 18: Blog title text should not overflow */
+  article.bg-white h1 {
+    overflow-wrap: break-word !important;
+    word-wrap: break-word !important;
+    hyphens: auto !important;
+  }
+
+  /* Level 19: Prevent any blog content from escaping container bounds */
+  article.bg-white {
+    contain: layout !important;
+  }
+
+  /* Level 20: Explicit static positioning for all blog header children */
+  article.bg-white > header > * {
+    position: static !important;
+    transform: none !important;
+  }
+  
+  /* Level 21: Add safe vertical spacing below blog header to prevent overlap */
+  /* This ensures content (including infographics) starts below title/metadata */
+  article.bg-white > header {
+    padding-bottom: 2rem !important;
+    margin-bottom: 2rem !important;
+  }
+  
+  /* Level 22: Ensure first content element after header has clear spacing */
+  article.bg-white > header + * {
+    margin-top: 1.5rem !important;
+  }
+
+  /* ===================================================================
+     MICROSOFT 365 VS GOOGLE WORKSPACE BLOG BODY ISOLATION
+     Specific CSS protection for blog content area only
+     Does NOT affect: Header, Navbar, Breadcrumb, Footer, Sidebar
+     =================================================================== */
+
+  /* Block external absolute/fixed positioned decorative elements from appearing in blog body */
+  .ng-blog-body-isolated *:not([class*="infographic"]) {
+    position: static !important;
+  }
+
+  /* Remove pseudo-element decorations injected from external sources */
+  .ng-blog-body-isolated *::before,
+  .ng-blog-body-isolated *::after {
+    content: none !important;
+  }
+
+  /* Hide any external floating badges, shapes, or numbered decorations */
+  .ng-blog-body-isolated [class*="diamond"],
+  .ng-blog-body-isolated [class*="badge"],
+  .ng-blog-body-isolated [class*="floating"],
+  .ng-blog-body-isolated .absolute:not([class*="infographic"] .absolute),
+  .ng-blog-body-isolated .fixed:not([class*="infographic"] .fixed) {
+    display: none !important;
+    visibility: hidden !important;
+    opacity: 0 !important;
+  }
+
+  /* Block numbered badges from external infographics (1, 2, 3) */
+  .ng-blog-body-isolated [class*="bg-emerald"] [class*="rounded"],
+  .ng-blog-body-isolated [class*="bg-blue"] [class*="rounded"],
+  .ng-blog-body-isolated [class*="bg-cyan"] [class*="rounded"] {
+    display: none !important;
+  }
+
+  /* Remove external gradient backgrounds */
+  .ng-blog-body-isolated .bg-gradient-to-br:not([class*="infographic"]),
+  .ng-blog-body-isolated .bg-gradient-to-r:not([class*="infographic"]),
+  .ng-blog-body-isolated .bg-gradient-to-l:not([class*="infographic"]) {
+    background: transparent !important;
+  }
+
+  /* Override any transform positioning from external sources */
+  .ng-blog-body-isolated *:not([class*="infographic"]) {
+    transform: none !important;
+  }
+
+  /* Ensure normal overflow for blog content */
+  .ng-blog-body-isolated {
+    overflow: visible !important;
+    position: relative !important;
+    isolation: isolate !important;
+    z-index: 1 !important;
+  }
+
+  /* Preserve normal blog navigation (Previous/Next Post buttons) */
+  .ng-blog-body-isolated article .border-t,
+  .ng-blog-body-isolated article nav,
+  .ng-blog-body-isolated article button {
+    position: static !important;
+  }
+
+  /* EXCEPTION: Allow blog's own infographic to function normally */
+  .ng-blog-body-isolated [class*="Microsoft365VsGoogleWorkspaceInfographic"],
+  .ng-blog-body-isolated [class*="Microsoft365VsGoogleWorkspaceInfographic"] * {
+    position: initial !important;
+    transform: initial !important;
+  }
+
+  .ng-blog-body-isolated [class*="Microsoft365VsGoogleWorkspaceInfographic"] *::before,
+  .ng-blog-body-isolated [class*="Microsoft365VsGoogleWorkspaceInfographic"] *::after {
+    content: initial !important;
+  }
+
+  /* ===================================================================
+     EMAIL INFRASTRUCTURE BLOG - REMOVE GREY BACKGROUNDS
+     Target: "Why Email Infrastructure Is Not 'Just Another Server'"
+     Scope: ONLY this blog page's content area
+     =================================================================== */
+
+  /* AGGRESSIVE OVERRIDE: Remove ALL grey backgrounds from this blog */
+  .ng-blog-no-grey-bg *[class*="bg-gray"],
+  .ng-blog-no-grey-bg *[class*="bg-slate"],
+  .ng-blog-no-grey-bg *[class*="bg-neutral"],
+  .ng-blog-no-grey-bg .bg-gray-50,
+  .ng-blog-no-grey-bg .bg-gray-100,
+  .ng-blog-no-grey-bg .bg-slate-50,
+  .ng-blog-no-grey-bg .bg-neutral-50 {
+    background-color: white !important;
+    background: white !important;
+  }
+
+  /* Remove grey from hover states */
+  .ng-blog-no-grey-bg *[class*="hover:bg-gray"]:hover,
+  .ng-blog-no-grey-bg *[class*="hover:bg-slate"]:hover {
+    background-color: #f8fafc !important;
+  }
+
+  /* Remove all borders with grey colors */
+  .ng-blog-no-grey-bg *[class*="border-gray"],
+  .ng-blog-no-grey-bg .border-gray-200 {
+    border-color: #e5e7eb !important;
+  }
+
+  /* Target specific blog content elements */
+  .ng-blog-no-grey-bg div.rounded-lg,
+  .ng-blog-no-grey-bg div.border {
+    background-color: white !important;
+    border-color: #e5e7eb !important;
+  }
+
+  /* Override prose/article blockquotes */
+  .ng-blog-no-grey-bg blockquote,
+  .ng-blog-no-grey-bg .prose blockquote {
+    background-color: white !important;
+    border-left: 4px solid #0060b4 !important;
+  }
+
+  /* Override author bio card */
+  .ng-blog-no-grey-bg article + div,
+  .ng-blog-no-grey-bg .border.rounded-lg.p-6 {
+    background-color: white !important;
+  }
+
+  /* Override prev/next navigation cards */
+  .ng-blog-no-grey-bg nav button,
+  .ng-blog-no-grey-bg nav .group {
+    background-color: white !important;
+    border: 1px solid #e5e7eb !important;
+  }
+
+  .ng-blog-no-grey-bg nav button:hover,
+  .ng-blog-no-grey-bg nav .group:hover {
+    background-color: #f8fafc !important;
+    border-color: #0060b4 !important;
+  }
+
+  /* Code blocks should keep their dark background */
+  .ng-blog-no-grey-bg pre,
+  .ng-blog-no-grey-bg code.bg-gray-900 {
+    background-color: #111827 !important;
+  }
+
+  /* Inline code should be minimal */
+  .ng-blog-no-grey-bg code:not(pre code) {
+    background-color: #f1f5f9 !important;
+  }
+
+  /* NUCLEAR OPTION: Target all divs with bg-gray classes inside blog wrapper */
+  .ng-blog-no-grey-bg div[class~="bg-gray-50"],
+  .ng-blog-no-grey-bg div[class~="bg-gray-100"],
+  .ng-blog-no-grey-bg section[class~="bg-gray-50"] {
+    background-color: white !important;
+  }
+
+  /* Specific overrides for Table of Contents and content boxes */
+  .ng-blog-no-grey-bg .border.border-gray-200.rounded-lg.p-6,
+  .ng-blog-no-grey-bg .border.border-gray-200.rounded-lg.p-5 {
+    background-color: white !important;
+  }
+
+  /* Grid cards inside this blog */
+  .ng-blog-no-grey-bg .grid > div[class*="bg-gray"] {
+    background-color: white !important;
+  }
+
+  /* Space-y containers */
+  .ng-blog-no-grey-bg .space-y-6 > div[class*="bg-gray"],
+  .ng-blog-no-grey-bg .space-y-4 > div[class*="bg-gray"] {
+    background-color: white !important;
+  }
+
+  /* Flex containers with grey backgrounds */
+  .ng-blog-no-grey-bg .flex.items-start.gap-4 {
+    background-color: transparent !important;
+  }
+
+  /* ========================================================================
+     ULTIMATE NUCLEAR OVERRIDE - Force white background on ALL elements
+     Uses maximum CSS specificity to override Tailwind utility classes
+     ======================================================================== */
+  
+  /* Target every single div with bg-gray-50 class */
+  .ng-blog-no-grey-bg div.bg-gray-50.border.border-gray-200.rounded-lg.p-6,
+  .ng-blog-no-grey-bg div.bg-gray-50.border.border-gray-200.rounded-lg.p-5,
+  .ng-blog-no-grey-bg div.bg-gray-50.border.border-gray-200.rounded-lg.p-6.mb-8,
+  .ng-blog-no-grey-bg div.bg-gray-50.border.border-gray-200.rounded-lg.p-6.mb-6,
+  .ng-blog-no-grey-bg div.bg-gray-50.border.border-gray-200.rounded-lg.p-6.flex.items-start.gap-4,
+  .ng-blog-no-grey-bg div.bg-gray-50.border.border-gray-200.rounded-lg.p-8,
+  .ng-blog-no-grey-bg div.bg-gray-50.border.border-gray-200.rounded-lg.p-6.hover\:border-blue-600 {
+    background-color: white !important;
+    background-image: none !important;
+  }
+
+  /* Force white on ALL grey backgrounds - with highest specificity */
+  html body .ng-blog-no-grey-bg div.bg-gray-50,
+  html body .ng-blog-no-grey-bg div.bg-gray-100,
+  html body .ng-blog-no-grey-bg section.bg-gray-50 {
+    background-color: white !important;
+    background-image: none !important;
+  }
+
+  /* Override specific content structures */
+  .ng-blog-no-grey-bg .space-y-6 > div.bg-gray-50,
+  .ng-blog-no-grey-bg .space-y-4 > div.bg-gray-50,
+  .ng-blog-no-grey-bg .grid.md\:grid-cols-2 > div.bg-gray-50,
+  .ng-blog-no-grey-bg .grid.md\:grid-cols-3 > div.bg-gray-50 {
+    background-color: white !important;
+    background-image: none !important;
+  }
+
+  /* Text center CTA at the bottom */
+  .ng-blog-no-grey-bg .text-center.bg-gray-50 {
+    background-color: white !important;
+    background-image: none !important;
+  }
+}
